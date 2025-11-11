@@ -18,8 +18,6 @@ The application is structured as a modular VS Code extension with supporting bac
 - **Core Languages**:
   - Python (primary logic, text mining, and search processing)
   - JavaScript/TypeScript (VS Code extension frontend and commands)
-  - Bash (Linux installer and automation scripts)
-  - Batch (Windows installer and setup scripts)
 
 - **VS Code Extension ( (JavaScript/TypeScript)**: Registers commands, listens to editor events, captures selected text or context, and communicates with the Python backend via child process execution or local API.
 
